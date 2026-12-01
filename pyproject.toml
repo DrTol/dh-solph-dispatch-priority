@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dh-solph-dispatch-priority"
+version = "0.3.0"
+description = "District heating dispatch priority optimisation extension for oemof.solph and Pyomo"
+keywords = ["district heating", "district cooling", "thermal energy systems", "dispatch optimisation", "renewable heat", "oemof.solph", "pyomo"]
+requires-python = ">=3.11"
+dependencies = ["oemof.solph>=0.6.5,<0.7", "pyomo>=6.8", "highspy", "pandas>=2.2"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+norecursedirs = [".git", ".venv", "build", "dist", "z_archieve", "z_archive", "updates"]

@@ -1,0 +1,5 @@
+oemof.solph>=0.6.5,<0.7
+pyomo>=6.8
+highspy
+pandas>=2.2
+pytest>=8

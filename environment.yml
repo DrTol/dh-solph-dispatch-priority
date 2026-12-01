@@ -1,0 +1,13 @@
+# Dedicated environment for the standalone district-heating dispatch priority example.
+name: dh-solph-priority
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pandas>=2.2,<4
+  - pyomo>=6.8
+  - highspy
+  - pytest>=8
+  - pip:
+      - oemof.solph>=0.6.5,<0.7

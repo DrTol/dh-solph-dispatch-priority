@@ -1,0 +1,44 @@
+{
+  "project": "Public 48-hour demonstration of independent thermal-generator dispatch priorities",
+  "year": 2024,
+  "demand_csv": "data/samples/sample_48h.csv",
+  "time_step_hours": 1,
+  "currency": "EUR",
+  "solver": "highs",
+  "economic_tolerance_fraction": 0.005,
+  "technical": {
+    "hp": {
+      "heat_capacity_mw": 4.0,
+      "cop": 3.1677,
+      "electricity_price_eur_mwh": 60.0
+    },
+    "biomass": {
+      "heat_capacity_mw": 4.0,
+      "efficiency": 0.8,
+      "fuel_price_eur_mwh": 36.0
+    },
+    "ng": {
+      "heat_capacity_mw": 8.0,
+      "efficiency": 0.9,
+      "fuel_price_eur_mwh": 72.0
+    }
+  },
+  "priorities": {
+    "calculated": {
+      "hp": "calculated",
+      "biomass": "calculated",
+      "ng": "calculated"
+    },
+    "mixed": {
+      "hp": "calculated",
+      "biomass": "high",
+      "ng": "low"
+    }
+  },
+  "notes": [
+    "Synthetic, short-duration sample; not an actual yearly simulation.",
+    "Energy prices and conversion factors are illustrative.",
+    "No TES, network losses, emissions, startup costs, or minimum load constraints.",
+    "Manual preferences are soft and economically constrained; ranks are ordinal labels, not monetary penalties."
+  ]
+}
